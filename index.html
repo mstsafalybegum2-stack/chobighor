@@ -1,0 +1,55 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ছবিঘর: চাকরি ও ফর্মের ছবি, সই আর পিডিএফ ঠিক করুন</title>
+<meta name="description" content="ফ্রি বাংলা টুল: ছবি ৩০০×৩০০, সই ৩০০×৮০, কেবি কমানো, ব্যাকগ্রাউন্ড বদল ও পিডিএফ। ফাইল আপনার ফোনেই থাকে।">
+<meta name="theme-color" content="#0b6e4f"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- AdSense অনুমোদনের পর আপনার স্ক্রিপ্ট এখানে বসাবেন -->
+</head><body>
+<header><a class="logo" href="./"><img src="icon.svg" alt="" width="34">ছবিঘর</a><button id="theme">ডার্ক/লাইট</button></header>
+<main>
+<h1>ফর্মে ছবি আপলোড হচ্ছে না? মাপ বেছে নিন, ঠিক হয়ে যাবে।</h1>
+<p>আপনার ছবি কোনো সার্ভারে যায় না।</p>
+<nav><button data-tab="img" class="on">ছবি ও সই</button><button data-tab="pdf">পিডিএফ</button><button data-tab="guide">মাপের গাইড</button></nav>
+
+<section id="img">
+<label class="drop">ছবি বাছুন বা এখানে টেনে আনুন (একাধিক চলবে)<input id="files" type="file" accept="image/*" multiple hidden></label>
+<label>কিসের জন্য<select id="preset"></select></label>
+<div class="row"><label>প্রস্থ px<input id="w" type="number" min="1"></label><label>উচ্চতা px<input id="h" type="number" min="1"></label><label>সর্বোচ্চ KB<input id="kb" type="number" min="1"></label></div>
+<div class="row"><label>ফরম্যাট<select id="fmt"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></label>
+<label>কোয়ালিটি<input id="q" type="range" min="10" max="100" value="90"></label></div>
+<button id="save">এই মাপ সেভ করুন</button>
+<details><summary>ক্রপ ঠিক করুন</summary>
+<label>জুম<input id="zoom" type="range" min="100" max="300" value="100"></label>
+<label>ডানে-বামে<input id="x" type="range" max="100" value="50"></label>
+<label>উপরে-নিচে<input id="y" type="range" max="100" value="50"></label></details>
+<label class="check"><input id="clean" type="checkbox"> সইয়ের পেছনটা সাদা করুন</label>
+<label class="check"><input id="bg" type="checkbox"> মানুষের পেছনের ব্যাকগ্রাউন্ড বদলান (ইন্টারনেট লাগবে)</label>
+<label>ব্যাকগ্রাউন্ডের রং<input id="color" type="color" value="#ffffff"></label>
+<button id="auto">মুখ মাঝখানে আনুন</button>
+<p id="msg" role="status"></p>
+<div class="compare"><figure><img id="before" alt="আগের ছবি" hidden><figcaption>আগে</figcaption></figure><figure class="frame"><img id="after" alt="নতুন ছবি" hidden><figcaption>পরে</figcaption></figure></div>
+<div class="row"><button id="dl" class="main">ডাউনলোড</button><button id="share">শেয়ার</button><button id="all">সবগুলো ডাউনলোড</button></div>
+</section>
+
+<section id="pdf" hidden>
+<label>ছবি বা পিডিএফ বাছুন (বাছার ক্রমেই জোড়া লাগবে)<input id="pfiles" type="file" accept="image/*,application/pdf" multiple></label>
+<button id="merge" class="main">একটি পিডিএফ বানান</button>
+<button id="shrink">পিডিএফ ছোট করুন</button>
+<p><small>ছোট করলে পাতাগুলো ছবি হয়ে যায়, লেখা আর সিলেক্ট করা যায় না।</small></p>
+<p id="pmsg" role="status"></p>
+</section>
+
+<section id="guide" hidden>
+<table><tr><th>কাজ</th><th>মাপ (px)</th><th>সীমা</th></tr>
+<tr><td>টেলিটক চাকরির ছবি</td><td>৩০০×৩০০</td><td>১০০ KB</td></tr>
+<tr><td>টেলিটক চাকরির সই</td><td>৩০০×৮০</td><td>৬০ KB</td></tr></table>
+<p>আবেদনের আগে সার্কুলারের সাথে মাপ মিলিয়ে নিন। অন্য মাপগুলো সাধারণ মাপ, সরকারি নিয়ম নয়।</p>
+</section>
+<!-- বিজ্ঞাপনের জায়গা -->
+</main>
+<footer><a href="info.html#about">আমাদের সম্পর্কে</a> <a href="info.html#privacy">প্রাইভেসি</a> <a href="info.html#terms">শর্তাবলী</a> <a href="info.html#contact">যোগাযোগ</a></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="app.js"></script></body></html>

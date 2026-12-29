@@ -1,0 +1,19 @@
+:root{--bg:#f3f7f6;--card:#fff;--ink:#102a23;--line:#bfd3cc;--go:#0b6e4f}
+:root.dark{--bg:#0f1d19;--card:#172b25;--ink:#e6f2ee;--line:#35544a;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hind Siliguri",sans-serif}
+header,main,footer{max-width:680px;margin:auto;padding:14px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;gap:8px;align-items:center;font-weight:700;font-size:1.4rem;text-decoration:none}
+a{color:inherit}h1{font-size:1.7rem;line-height:1.35}
+button,input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+button{cursor:pointer}button.main,nav .on{background:var(--go);color:#fff;border-color:var(--go)}
+label{display:block;margin:10px 0}label>input:not([type=checkbox]),label>select{display:block;width:100%}
+input[type=color]{height:44px}
+nav,.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1;min-width:90px}
+.drop{border:2px dashed var(--go);border-radius:12px;padding:28px;text-align:center;background:var(--card)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+figure{margin:0;padding:10px;text-align:center;background:var(--card)}figure img{max-width:100%}
+.frame{outline:2px dashed var(--go)}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left}
+footer{display:flex;gap:14px;flex-wrap:wrap}
